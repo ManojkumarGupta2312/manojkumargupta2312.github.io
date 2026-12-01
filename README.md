@@ -2,6 +2,12 @@
 
 This is a complete, framework-free static website for the GitHub Pages repository `ManojkumarGupta2312/manojkumargupta2312.github.io`.
 
+## APS DFD 2026 — completed oral presentation (1 December 2026)
+
+The APS Division of Fluid Dynamics annual meeting has now concluded. The website's presentation record states that Manojkumar I. Gupta **delivered** the oral talk “Vortex-ring-induced clustering and collision enhancement of polydisperse droplets” on **24 November 2026** at the **79th APS DFD Annual Meeting** (22–24 November 2026), held at the **Orange County Convention Center, Orlando, Florida, USA**. It identifies co-author **Narsing Kumar Jha** and the session **“Particle-Laden Flows: Collision and Aggregation.”** The original author-supplied abstract, funding statement and clickable **Abstract +** disclosure are unchanged. The CV supplied in the user's latest bundle already lists the completed oral presentation and has been retained byte-for-byte.
+
+All other site content, videos, photos, autoplay/reset interactions, no-fullscreen controls, downloadable PDFs and CV remain unchanged.
+
 ## Latest update — research media viewing (30 November 2026)
 
 The research images and videos are viewable but their normal browser download and drag controls are discouraged; public GitHub Pages cannot technically guarantee that media cannot be copied. See `MEDIA_ACCESS_LIMITATIONS.md`. Papers, abstracts, posters and the CV are unchanged and downloadable. Unused original media duplicates are omitted from this release.
