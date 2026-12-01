@@ -2,7 +2,7 @@
 
 <html lang="en"><head>
 <meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/>
-<meta content="#122c3b" name="theme-color"/><meta content="light" name="color-scheme"/>
+<meta content="#122c3b" name="theme-color"/><meta content="index,follow,noimageindex,max-image-preview:none" name="robots"/><meta content="light" name="color-scheme"/>
 <meta content="Manojkumar I. Gupta — experimental fluid mechanics researcher at IIT Delhi. Explore real vortex-ring, droplet-clustering and turbulent-boundary-layer experiments, publications and collaborations." name="description"/>
 <meta content="profile" property="og:type"/><meta content="Manojkumar I. Gupta | Experimental Fluid Mechanics" property="og:title"/>
 <meta content="Building experiments to reveal what vortices and turbulence do to droplets." property="og:description"/>
@@ -10,8 +10,7 @@
 <link href="assets/images/favicon.svg" rel="icon" type="image/svg+xml"/>
 <!-- Full CSS is also embedded below so this site stays styled if its CSS file fails to load. -->
 <link href="assets/css/styles.css" rel="stylesheet"/>
-<style id="site-style-failsafe">
-/* Manojkumar I. Gupta — Visual academic research portfolio / 2026
+<style id="site-style-failsafe">/* Manojkumar I. Gupta — Visual academic research portfolio / 2026
    Exact same CSS is embedded inside index.html as an offline styling failsafe. */
 :root{--ink:#173244;--ink2:#314b5b;--slate:#5f7480;--subtle:#8598a1;--copper:#a5714c;--accent:#ae7951;--cream:#faf9f5;--wash:#f4f6f4;--line:#dce3e3;--dark:#102b3b;--sans:'Segoe UI',Arial,Helvetica,sans-serif;--serif:Georgia,'Iowan Old Style','Times New Roman',serif}
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:84px}body{font:15px/1.7 var(--sans);color:var(--ink);background:#fff;margin:0;-webkit-font-smoothing:antialiased;overflow-wrap:break-word}img,video{max-width:100%}img{height:auto}button{font:inherit}a{color:inherit;text-decoration:none}a:hover{color:#925f39}a:focus-visible,button:focus-visible,summary:focus-visible,video:focus-visible{outline:3px solid #b57c4d;outline-offset:4px}p,h1,h2,h3,figure{margin:0}p{margin-bottom:1em}p:last-child{margin-bottom:0}h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.038em;line-height:1.16}.container{width:min(calc(100% - 88px),1244px);margin-inline:auto}.skip-link{position:absolute;top:-130px;left:15px;z-index:1000;padding:10px 17px;background:#fff;border:2px solid var(--dark)}.skip-link:focus{top:12px}.section-eyebrow,.eyebrow{font-size:10.7px;font-weight:780;line-height:1.5;letter-spacing:.14em;color:#9a6a47;text-transform:uppercase}.section-eyebrow{margin-bottom:17px}.accent-period{color:var(--accent)}
@@ -264,6 +263,20 @@
  .contact-email-item .contact-email{font-size:19px}
 }
 
+/* Research-media reuse deterrents: browser UI only, not access control. */
+.story-media img, .story-media video, .portrait img, .image-viewer img {
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.media-permission-note {
+  color: #a8beca;
+  font-size: 10.6px;
+  line-height: 1.6;
+  text-align: center;
+  margin: -8px 16px 17px;
+}
 </style>
 <title>Manojkumar I. Gupta — Experimental Fluid Mechanics</title>
 </head>
@@ -294,7 +307,7 @@
 <div class="hero-actions"><a class="solid-button" href="#research">Explore the experiments <span aria-hidden="true">↗</span></a><a class="underlined-link" href="files/manojkumar-gupta-cv.pdf" rel="noopener noreferrer" target="_blank">Curriculum vitae <span aria-hidden="true">↗</span></a></div>
 <p class="availability">Interested in postdoctoral research, academic appointments and collaborative experiments.</p>
 </div>
-<figure class="portrait"><div aria-hidden="true" class="portrait-corner"></div><img alt="Portrait of Manojkumar I. Gupta" fetchpriority="high" height="1000" src="assets/images/profile-photo.jpg" width="777"/><figcaption><span>MANOJKUMAR I. GUPTA</span><span>NEW DELHI, INDIA</span></figcaption></figure>
+<figure class="portrait"><div aria-hidden="true" class="portrait-corner"></div><img alt="Portrait of Manojkumar I. Gupta" draggable="false" fetchpriority="high" height="1000" oncontextmenu="return false" src="assets/images/profile-photo.jpg" width="777"/><figcaption><span>MANOJKUMAR I. GUPTA</span><span>NEW DELHI, INDIA</span></figcaption></figure>
 </section>
 <section aria-labelledby="roadmap-title" class="physics-roadmap" id="motivation">
 <div class="container">
@@ -327,53 +340,52 @@
 </div>
 </div>
 </section>
-
 <section class="research" id="research"><div class="container"><div class="section-head"><div><p class="section-eyebrow">RESEARCH IN MOTION</p><h2>Inside the experiments<span class="accent-period">.</span></h2></div><p>Original high-speed recordings and analysis from my PhD research. Short explanations, real measurements—and more questions worth exploring.</p></div>
 <div class="chapter-heading chapter-vortex"><span class="chapter-index"><strong>01</strong><small>EXPERIMENT</small></span><h3>Build a vortex. Measure its flow.</h3><p>An isolated vortex reveals the carrier-flow scales before droplet interactions are introduced.</p></div>
 <article class="story-row" id="apparatus">
-<figure class="story-media image-media"><div class="media-frame"><img alt="Annotated photograph of the custom vortex-ring and droplet experimental arrangement" decoding="async" loading="lazy" src="assets/media/droplet laden vortex flow facility developed at IIT Delhi.png"/></div><figcaption>Vortex-ring–droplet experimental facility, IIT Delhi.</figcaption></figure>
+<figure class="story-media image-media"><div class="media-frame"><img alt="Annotated photograph of the custom vortex-ring and droplet experimental arrangement" decoding="async" draggable="false" loading="lazy" oncontextmenu="return false" src="assets/media/droplet laden vortex flow facility developed at IIT Delhi.png"/></div><figcaption>Vortex-ring–droplet experimental facility, IIT Delhi.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">01 <span class="kicker-rule"></span> EXPERIMENT DESIGN</span>
 <h3>An experimental facility built from the ground up.</h3><p>Together with Prof. Narsing Kumar Jha and the laboratory team, I helped develop the custom vortex-ring–droplet experimental facility at IIT Delhi—from material selection and fabrication to optical alignment, calibration and high-speed measurements.</p></div>
 </div></article>
 <article class="story-row" id="visualisation">
-<figure class="story-media image-media"><div class="media-frame"><img alt="High-speed fog-seeded vortex-ring propagation sequence" decoding="async" loading="lazy" src="assets/media/Snapshots showing the propogation of the vortex ring.jpg"/></div><figcaption>Successive experimental images of vortex-ring propagation.</figcaption></figure>
+<figure class="story-media image-media"><div class="media-frame"><img alt="High-speed fog-seeded vortex-ring propagation sequence" decoding="async" draggable="false" loading="lazy" oncontextmenu="return false" src="assets/media/Snapshots showing the propogation of the vortex ring.jpg"/></div><figcaption>Successive experimental images of vortex-ring propagation.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">02 <span class="kicker-rule"></span> FLOW VISUALISATION</span>
 <h3>First, make the invisible visible.</h3><p>Fog-seeded images bring a travelling vortex ring into view and expose the evolving structure of the flow. Its motion is simple to generate, but the particle response is not.</p></div>
 </div></article>
 <article class="story-row" id="characterisation">
-<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="Particle image velocimetry video showing vortex-ring velocity vectors and vorticity" controls="" playsinline="" poster="assets/images/poster-piv.jpg" preload="metadata"><source src="assets/media/Vortex ring PIV_analysed into the MAtalb PIVlab.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Experimental PIV velocity and vorticity fields.</figcaption></figure>
+<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="Particle image velocimetry video showing vortex-ring velocity vectors and vorticity" controls="" controlslist="nodownload" draggable="false" oncontextmenu="return false" playsinline="" poster="assets/images/poster-piv.jpg" preload="metadata"><source src="assets/media/Vortex ring PIV_analysed into the MAtalb PIVlab.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Experimental PIV velocity and vorticity fields.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">03 <span class="kicker-rule"></span> FLOW CHARACTERISATION</span>
 <h3>Looking beyond the vortex shape.</h3><p>Time-resolved particle image velocimetry connects the visible structure with velocity, vorticity, circulation and vortex-core scales—the quantities that govern the ensuing droplet interaction.</p></div>
 </div></article>
 <article class="story-row" id="interaction">
-<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="High-speed experimental movie of polydisperse water droplets encountering a vortex ring" controls="" playsinline="" poster="assets/images/poster-interaction.jpg" preload="metadata"><source src="assets/media/Interaction of vortex ring with polydisperse droplets.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Original high-speed vortex–droplet interaction footage.</figcaption></figure>
+<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="High-speed experimental movie of polydisperse water droplets encountering a vortex ring" controls="" controlslist="nodownload" draggable="false" oncontextmenu="return false" playsinline="" poster="assets/images/poster-interaction.jpg" preload="metadata"><source src="assets/media/Interaction of vortex ring with polydisperse droplets.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Original high-speed vortex–droplet interaction footage.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">04 <span class="kicker-rule"></span> DROPLET–VORTEX INTERACTION</span>
 <h3>A single vortex. Many different journeys.</h3><p>Watch how polydisperse droplets respond as a ring passes through. Near-core deflection, fly-by motion and comparatively weak far-field encounters emerge from the same coherent flow.</p></div>
 </div></article>
 <div class="chapter-heading second-chapter chapter-droplets"><span class="chapter-index"><strong>02</strong><small>INTERACTION</small></span><h3>Follow the droplets.</h3><p>From individual trajectories to clusters, voids and near-contact pair dynamics.</p></div>
 <article class="story-row" id="tracking">
-<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="MATLAB reconstruction of droplet trajectories in relation to the vortex" controls="" playsinline="" poster="assets/images/poster-tracking.jpg" preload="metadata"><source src="assets/media/Matlab analysed movie of exp. clip of interaction of vortex ring with droplets.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Measured trajectories and vortex-frame reconstruction.</figcaption></figure>
+<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="MATLAB reconstruction of droplet trajectories in relation to the vortex" controls="" controlslist="nodownload" draggable="false" oncontextmenu="return false" playsinline="" poster="assets/images/poster-tracking.jpg" preload="metadata"><source src="assets/media/Matlab analysed movie of exp. clip of interaction of vortex ring with droplets.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Measured trajectories and vortex-frame reconstruction.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">05 <span class="kicker-rule"></span> LAGRANGIAN DYNAMICS</span>
 <h3>Following a droplet changes the view.</h3><p>In the translating vortex frame of reference, tracking reveals how each droplet moves relative to the coherent structure—not just across the laboratory image.</p></div>
 </div></article>
 <article class="story-row" id="clustering">
-<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="Experimental vortex-frame droplet Voronoï tessellation movie" controls="" playsinline="" poster="assets/images/poster-voronoi.jpg" preload="metadata"><source src="assets/media/Vortex ring frame voronoii analysis.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Voronoï classification of droplets in the vortex frame.</figcaption></figure>
+<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="Experimental vortex-frame droplet Voronoï tessellation movie" controls="" controlslist="nodownload" draggable="false" oncontextmenu="return false" playsinline="" poster="assets/images/poster-voronoi.jpg" preload="metadata"><source src="assets/media/Vortex ring frame voronoii analysis.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Voronoï classification of droplets in the vortex frame.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">06 <span class="kicker-rule"></span> PREFERENTIAL CONCENTRATION</span>
 <h3>Patterns hiding in a cloud of points.</h3><p>Voronoï tessellation exposes droplet-rich clusters and depleted voids. Their locations change across and around the moving vortex, revealing more than an average concentration can.</p></div>
 </div></article>
 <article class="story-row" id="pairs">
-<figure class="story-media image-media"><div class="media-frame"><img alt="Time-averaged kinematic near-contact kernel showing contours and three-dimensional representation" decoding="async" loading="lazy" src="assets/images/kinematic-kernel-thesis-fig-5-8.webp"/></div><figcaption>Size-pair-resolved near-contact kernel, submitted thesis, figure 5.8.</figcaption></figure>
+<figure class="story-media image-media"><div class="media-frame"><img alt="Time-averaged kinematic near-contact kernel showing contours and three-dimensional representation" decoding="async" draggable="false" loading="lazy" oncontextmenu="return false" src="assets/images/kinematic-kernel-thesis-fig-5-8.webp"/></div><figcaption>Size-pair-resolved near-contact kernel, submitted thesis, figure 5.8.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">07 <span class="kicker-rule"></span> PAIR DYNAMICS</span>
 <h3>Closer together—but moving towards each other?</h3><p>Clustering is not enough to establish encounters. Pair concentration and radial relative velocity are combined to estimate kinematic near-contact kernels, while keeping physical collision and coalescence distinct.</p></div>
 </div></article>
 <div class="chapter-heading second-chapter chapter-turbulence"><span class="chapter-index"><strong>03</strong><small>TURBULENCE</small></span><h3>Bring the question into shear turbulence.</h3><p>Controlled, ABL-like shear turbulence introduces a longer interaction history.</p></div>
 <article class="story-row" id="tbl-facility">
-<figure class="story-media image-media"><div class="media-frame"><img alt="Photographs of the rough-wall turbulent-boundary-layer wind tunnel and illuminated test section" decoding="async" loading="lazy" src="assets/images/tbl-facility.jpg"/></div><figcaption>Wind-tunnel facility and illuminated turbulent-boundary-layer experiment.</figcaption></figure>
+<figure class="story-media image-media"><div class="media-frame"><img alt="Photographs of the rough-wall turbulent-boundary-layer wind tunnel and illuminated test section" decoding="async" draggable="false" loading="lazy" oncontextmenu="return false" src="assets/images/tbl-facility.jpg"/></div><figcaption>Wind-tunnel facility and illuminated turbulent-boundary-layer experiment.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">08 <span class="kicker-rule"></span> TURBULENT BOUNDARY LAYER</span>
 <h3>Then, the experiment gets more complex.</h3><p>The rough-wall wind-tunnel facility produced an approximately 1 m thick turbulent boundary layer. It let us study droplet dynamics after sustained exposure to shear and turbulent fluctuations—an atmospheric-boundary-layer-like experiment, not a complete simulation of clouds.</p></div>
 </div></article>
 <article class="story-row" id="tbl-voronoi">
-<figure class="story-media video-media"><div class="media-frame"><video aria-label="Voronoï analysis of the droplet field in a rough-wall turbulent boundary layer" controls="" playsinline="" poster="assets/images/tbl-video-poster.jpg" preload="metadata"><source src="assets/media/tbl-voronoi.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Time-resolved TBL droplet Voronoï analysis.</figcaption></figure>
+<figure class="story-media video-media"><div class="media-frame"><video aria-label="Voronoï analysis of the droplet field in a rough-wall turbulent boundary layer" controls="" controlslist="nodownload" draggable="false" oncontextmenu="return false" playsinline="" poster="assets/images/tbl-video-poster.jpg" preload="metadata"><source src="assets/media/tbl-voronoi.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Time-resolved TBL droplet Voronoï analysis.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">09 <span class="kicker-rule"></span> DROPLETS IN TURBULENCE</span>
 <h3>Does the organisation survive turbulence?</h3><p>Even after prolonged exposure to a turbulent boundary layer, the droplet positions remain non-random. The comparison with isolated vortices opens up questions about interaction history and clustering.</p></div>
 </div></article>
@@ -396,10 +408,9 @@
 <div class="contact-email-item"><span class="email-type">RESEARCH CORRESPONDENCE</span><a class="contact-email" href="mailto:mgresearch12@gmail.com">mgresearch12@gmail.com <span aria-hidden="true">↗</span></a></div>
 </div></div><div class="contact-details"><span class="detail-title">FE2B FLUIDS LAB</span><address>Room 133, Fluid Mechanics Laboratory<br/>Department of Applied Mechanics<br/>Indian Institute of Technology Delhi<br/>New Delhi 110016, India</address><span class="detail-title">PROFESSIONAL LINKS</span><div class="socials"><a href="https://scholar.google.com/citations?user=jcx9DrMAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Google Scholar ↗</a><a href="https://orcid.org/0009-0002-3814-1960" rel="noopener noreferrer" target="_blank">ORCID ↗</a><a href="https://www.linkedin.com/in/manojkumar-gupta-09975a247/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a href="https://narsingjha.github.io/" rel="noopener noreferrer" target="_blank">FE2B Fluids Lab ↗</a></div></div></div></section>
 </main>
-<footer class="site-footer"><div class="container footer-grid"><span>© <span id="copyright-year">2026</span> Manojkumar I. Gupta</span><span>Experimental fluid mechanics · IIT Delhi</span><a href="#top">Back to top ↑</a></div></footer>
-<dialog aria-label="View research image" class="image-viewer" id="image-viewer"><button aria-label="Close image viewer" class="viewer-close" type="button">Close ×</button><img alt="" src=""/><p class="viewer-caption"></p></dialog>
-<script id="site-script-failsafe">
-// Progressive enhancement: site remains readable if JS is disabled.
+<footer class="site-footer"><div class="container footer-grid"><span>© <span id="copyright-year">2026</span> Manojkumar I. Gupta</span><span>Experimental fluid mechanics · IIT Delhi</span><a href="#top">Back to top ↑</a></div><p class="media-permission-note">Please request permission before reusing research photographs or videos.</p></footer>
+<dialog aria-label="View research image" class="image-viewer" id="image-viewer"><button aria-label="Close image viewer" class="viewer-close" type="button">Close ×</button><img alt="" draggable="false" oncontextmenu="return false" src=""/><p class="viewer-caption"></p></dialog>
+<script id="site-script-failsafe">// Progressive enhancement: site remains readable if JS is disabled.
 (()=>{'use strict';
  const menu=document.querySelector('.nav-toggle'),nav=document.querySelector('.nav-links');
  if(menu&&nav){const close=()=>{nav.classList.remove('is-open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation')};menu.addEventListener('click',()=>{let isOpen=!nav.classList.contains('is-open');nav.classList.toggle('is-open',isOpen);menu.setAttribute('aria-expanded',String(isOpen));menu.setAttribute('aria-label',isOpen?'Close navigation':'Open navigation')});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});document.addEventListener('click',e=>{if(!nav.contains(e.target)&&!menu.contains(e.target))close()})}
@@ -407,6 +418,21 @@
  const videos=[...document.querySelectorAll('video')];videos.forEach(v=>v.addEventListener('play',()=>{for(const other of videos)if(other!==v&&!other.paused)other.pause()}));
  const dlg=document.querySelector('#image-viewer');if(dlg&&typeof dlg.showModal==='function'){const target=dlg.querySelector('img'),caption=dlg.querySelector('.viewer-caption');document.querySelectorAll('.image-media .media-frame img').forEach(img=>{img.setAttribute('tabindex','0');img.setAttribute('role','button');img.setAttribute('aria-label','Enlarge '+img.alt);function open(){target.src=img.currentSrc||img.src;target.alt=img.alt;caption.textContent=img.closest('figure').querySelector('figcaption')?.textContent||img.alt;dlg.showModal()}img.addEventListener('click',open);img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});dlg.querySelector('.viewer-close').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()})}
  if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const els=[...document.querySelectorAll('.story-copy-inner,.chapter-heading,.discovery-tile')];const observer=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){e.target.classList.add('is-visible');observer.unobserve(e.target)}}},{rootMargin:'0px 0px -15px 0px',threshold:.08});requestAnimationFrame(()=>{els.forEach(el=>{if(el.getBoundingClientRect().top<innerHeight+40)el.classList.add('is-visible')});document.body.classList.add('reveal-ready');els.forEach(e=>observer.observe(e))})}
-})();
-</script>
+
+ // Remove native download affordances where supported; this does not secure publicly served files.
+ videos.forEach(video=>{
+   video.setAttribute('controlslist','nodownload');
+   if(video.controlsList && typeof video.controlsList.add==='function'){
+     video.controlsList.add('nodownload');
+   }
+ });
+ const protectedTarget=(target)=>target instanceof Element && !!target.closest('.story-media .media-frame, .portrait, .image-viewer img');
+ document.addEventListener('contextmenu',event=>{
+   if(protectedTarget(event.target)) event.preventDefault();
+ },true);
+ document.addEventListener('dragstart',event=>{
+   if((event.target instanceof Element) && event.target.matches('img, video') && protectedTarget(event.target)) event.preventDefault();
+ },true);
+
+})();</script>
 </body></html>

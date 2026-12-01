@@ -1,0 +1,6 @@
+# Discourage cooperative crawlers from indexing research images and videos.
+# This does NOT prevent access, copying or downloading.
+User-agent: *
+Disallow: /assets/media/
+Disallow: /assets/images/
+

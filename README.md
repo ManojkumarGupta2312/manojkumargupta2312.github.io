@@ -2,6 +2,10 @@
 
 This is a complete, framework-free static website for the GitHub Pages repository `ManojkumarGupta2312/manojkumargupta2312.github.io`.
 
+## Latest update — research media viewing (30 November 2026)
+
+The research images and videos are viewable but their normal browser download and drag controls are discouraged; public GitHub Pages cannot technically guarantee that media cannot be copied. See `MEDIA_ACCESS_LIMITATIONS.md`. Papers, abstracts, posters and the CV are unchanged and downloadable. Unused original media duplicates are omitted from this release.
+
 ## What is new in this version (24 November 2026)
 
 - **Scientific introduction:** Uses the question **“What controls droplet encounters?”** instead of the inaccurate-sounding **“A cloud-scale question.”** Describes warm-cloud microphysics as a motivation, and distinguishes it from the controlled laboratory experiments.
@@ -17,8 +21,8 @@ This is a complete, framework-free static website for the GitHub Pages repositor
 ## Preview accurately
 
 1. Download the ZIP and choose **Extract All**. Do not try to open `index.html` while it is still inside the compressed ZIP.
-2. Open the extracted folder. You must see `index.html`, `assets`, `files` and `PREVIEWS` in the **same folder**.
-3. Double-click `index.html` to open it in the browser. Compare it with `PREVIEWS/WEBSITE_1366_HOMEPAGE.png` or `PREVIEWS/WEBSITE_375_HOMEPAGE.png`.
+2. Open the extracted folder. You must see `index.html`, `assets` and `files` in the **same folder**.
+3. Double-click `index.html` to preview the webpage in your browser. The preview screenshots were intentionally omitted from this public-site package to avoid publishing additional copies of research images.
 4. Check the research sections, APS abstract disclosure and both contact emails.
 
 ## Update the live GitHub Pages website (Windows)
@@ -42,7 +46,7 @@ Simply replace the file with the **exact filename** shown below (no HTML changes
 | TBL Voronoï recording | `assets/media/tbl-voronoi.mp4` | MP4, H.264 recommended |
 | Optional TBL video still | `assets/images/tbl-video-poster.jpg` | JPEG |
 
-Existing original videos and the user's newest two-page CV are included. The original experimental-media filenames are documented in `MEDIA_MAPPING.csv` and `media-config.json`. No full thesis PDF is distributed.
+All five **actively displayed** videos and the newest two-page CV are included. Unused duplicate source videos and images were removed to avoid extra public exposure. The original experimental-media filenames are documented in `MEDIA_MAPPING.csv` and `media-config.json`. No full thesis PDF is distributed.
 
 ## Scientific qualifications
 

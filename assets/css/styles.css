@@ -250,3 +250,18 @@
  .story-media.vortex-video-reduced{width:100%;max-width:100%}
  .contact-email-item .contact-email{font-size:19px}
 }
+
+/* Research-media reuse deterrents: browser UI only, not access control. */
+.story-media img, .story-media video, .portrait img, .image-viewer img {
+  -webkit-user-drag: none;
+  -webkit-touch-callout: none;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.media-permission-note {
+  color: #a8beca;
+  font-size: 10.6px;
+  line-height: 1.6;
+  text-align: center;
+  margin: -8px 16px 17px;
+}

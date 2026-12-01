@@ -1,15 +1,16 @@
-QUICK UPDATE — MANOJKUMAR GUPTA PORTFOLIO
+VIEW-ONLY MEDIA VERSION — GitHub Pages
 
-1. EXTRACT ALL files from the ZIP; do not double-click index.html inside the ZIP.
-2. Open extracted index.html. It should look like PREVIEWS/WEBSITE_1366_HOMEPAGE.png.
-3. GitHub Desktop → Repository → Show in Explorer.
-4. Replace old website files with ALL CONTENTS of this extracted website folder.
-   Keep .git, .github, CNAME and .nojekyll if present.
-5. GitHub Desktop → Commit to main → Push origin.
-6. Visit https://manojkumargupta2312.github.io/ after deployment and Ctrl+Shift+R.
+This bundle retains all 5 playable research videos and displayed photographs.
+Browser download buttons, right-click image/video save menus, drag-saving and Safari long-press menus are discouraged. PDF publications, conference abstracts/posters and CV remain downloadable.
 
-TO CHANGE PHOTOS/VIDEOS: replace these exact files in the repository:
-  assets/images/profile-photo.jpg
-  assets/images/tbl-facility.jpg
-  assets/media/tbl-voronoi.mp4
-Optional poster: assets/images/tbl-video-poster.jpg
+PUBLIC MEDIA WARNING: Viewing a public website means a technically skilled visitor can still retrieve or screen-record any displayed video or photograph. Public GitHub repositories can also be cloned. See MEDIA_ACCESS_LIMITATIONS.md.
+
+DEPLOY (Windows / GitHub Desktop):
+1. Extract the ZIP. index.html, assets/, files/ must appear at the top level.
+2. GitHub Desktop -> select manojkumargupta2312.github.io -> Repository -> Show in Explorer.
+3. Replace old website files and folders with ALL the new extracted files and folders. Delete obsolete items from the old assets/media and assets/images rather than leaving the unused originals there.
+4. Preserve .git, .github, CNAME, .nojekyll and other deployment configurations.
+5. GitHub Desktop -> Commit to main -> Push origin.
+6. Check website and PDF links, then hard-refresh Ctrl+Shift+R.
+
+For stricter control: do NOT host unprotected media on a public repository.
