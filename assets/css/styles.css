@@ -265,3 +265,10 @@
   text-align: center;
   margin: -8px 16px 17px;
 }
+
+/* Autoplaying scientific recordings are display-only: no fullscreen player controls. */
+.story-media.video-media .media-frame video{display:block;object-fit:contain;pointer-events:none}
+/* Images stay static at their natural ratio; do not present an enlargement affordance. */
+.image-media .media-frame img{cursor:default}
+.image-media .media-frame::after{content:none!important;display:none!important}
+/* No full-screen/lightbox overlay is created. */

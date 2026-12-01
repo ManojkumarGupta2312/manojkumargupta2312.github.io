@@ -1,16 +1,10 @@
-VIEW-ONLY MEDIA VERSION — GitHub Pages
+AUTOMATIC VIDEO WEBSITE — HOW TO PUBLISH
 
-This bundle retains all 5 playable research videos and displayed photographs.
-Browser download buttons, right-click image/video save menus, drag-saving and Safari long-press menus are discouraged. PDF publications, conference abstracts/posters and CV remain downloadable.
+1. Extract this ZIP fully: index.html, assets/ and files/ must be in the same folder.
+2. Open index.html to preview the site. Scroll a video into view: it should start playing MUTED and loop. Scroll away: it should pause and reset to its first frame.
+3. GitHub Desktop > select your GitHub Pages repository > Repository > Show in Explorer.
+4. Replace the OLD website files with ALL CONTENTS of this extracted folder. Preserve .git, .github, CNAME and .nojekyll if present. Index.html must be in repository ROOT.
+5. GitHub Desktop: Commit to main > Push origin.
+6. Open the website after Pages deployment and hard-refresh with Ctrl+Shift+R.
 
-PUBLIC MEDIA WARNING: Viewing a public website means a technically skilled visitor can still retrieve or screen-record any displayed video or photograph. Public GitHub repositories can also be cloned. See MEDIA_ACCESS_LIMITATIONS.md.
-
-DEPLOY (Windows / GitHub Desktop):
-1. Extract the ZIP. index.html, assets/, files/ must appear at the top level.
-2. GitHub Desktop -> select manojkumargupta2312.github.io -> Repository -> Show in Explorer.
-3. Replace old website files and folders with ALL the new extracted files and folders. Delete obsolete items from the old assets/media and assets/images rather than leaving the unused originals there.
-4. Preserve .git, .github, CNAME, .nojekyll and other deployment configurations.
-5. GitHub Desktop -> Commit to main -> Push origin.
-6. Check website and PDF links, then hard-refresh Ctrl+Shift+R.
-
-For stricter control: do NOT host unprotected media on a public repository.
+PDF publications / posters / CV retain their existing links. Fullscreen video controls and research image enlargement are disabled. Muted autoplay is required by browser policy.

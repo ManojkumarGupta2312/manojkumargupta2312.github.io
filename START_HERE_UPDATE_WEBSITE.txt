@@ -1,15 +1,10 @@
-QUICK UPDATE — MANOJKUMAR GUPTA PORTFOLIO
+AUTOMATIC VIDEO WEBSITE — HOW TO PUBLISH
 
-1. EXTRACT ALL files from the ZIP; do not double-click index.html inside the ZIP.
-2. Open extracted index.html. It should look like PREVIEWS/WEBSITE_1366_HOMEPAGE.png.
-3. GitHub Desktop → Repository → Show in Explorer.
-4. Replace old website files with ALL CONTENTS of this extracted website folder.
-   Keep .git, .github, CNAME and .nojekyll if present.
-5. GitHub Desktop → Commit to main → Push origin.
-6. Visit https://manojkumargupta2312.github.io/ after deployment and Ctrl+Shift+R.
+1. Extract this ZIP fully: index.html, assets/ and files/ must be in the same folder.
+2. Open index.html to preview the site. Scroll a video into view: it should start playing MUTED and loop. Scroll away: it should pause and reset to its first frame.
+3. GitHub Desktop > select your GitHub Pages repository > Repository > Show in Explorer.
+4. Replace the OLD website files with ALL CONTENTS of this extracted folder. Preserve .git, .github, CNAME and .nojekyll if present. Index.html must be in repository ROOT.
+5. GitHub Desktop: Commit to main > Push origin.
+6. Open the website after Pages deployment and hard-refresh with Ctrl+Shift+R.
 
-TO CHANGE PHOTOS/VIDEOS: replace these exact files in the repository:
-  assets/images/profile-photo.jpg
-  assets/images/tbl-facility.jpg
-  assets/media/tbl-voronoi.mp4
-Optional poster: assets/images/tbl-video-poster.jpg
+PDF publications / posters / CV retain their existing links. Fullscreen video controls and research image enlargement are disabled. Muted autoplay is required by browser policy.

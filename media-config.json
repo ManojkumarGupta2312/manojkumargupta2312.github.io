@@ -148,5 +148,17 @@
     "tbl_video": "assets/media/tbl-voronoi.mp4",
     "tbl_video_poster": "assets/images/tbl-video-poster.jpg"
   },
-  "editorial_note": "Standalone laboratory/gallery preview removed to avoid repeating research imagery. Four vortex-ring video players reduced 20% in desktop display width, not transcoded; TBL player unchanged."
+  "editorial_note": "Standalone laboratory/gallery preview removed to avoid repeating research imagery. Four vortex-ring video players reduced 20% in desktop display width, not transcoded; TBL player unchanged.",
+  "playback": {
+    "mode": "scroll-visible",
+    "videos": 5,
+    "muted": true,
+    "loop": true,
+    "min_visible_fraction": 0.32,
+    "reset_to_start_when_out_of_view": true,
+    "native_controls": false,
+    "fullscreen_control": false,
+    "picture_in_picture": false,
+    "image_lightbox": false
+  }
 }

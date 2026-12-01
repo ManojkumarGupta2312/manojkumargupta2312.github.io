@@ -277,6 +277,13 @@
   text-align: center;
   margin: -8px 16px 17px;
 }
+
+/* Autoplaying scientific recordings are display-only: no fullscreen player controls. */
+.story-media.video-media .media-frame video{display:block;object-fit:contain;pointer-events:none}
+/* Images stay static at their natural ratio; do not present an enlargement affordance. */
+.image-media .media-frame img{cursor:default}
+.image-media .media-frame::after{content:none!important;display:none!important}
+/* No full-screen/lightbox overlay is created. */
 </style>
 <title>Manojkumar I. Gupta — Experimental Fluid Mechanics</title>
 </head>
@@ -353,23 +360,23 @@
 <h3>First, make the invisible visible.</h3><p>Fog-seeded images bring a travelling vortex ring into view and expose the evolving structure of the flow. Its motion is simple to generate, but the particle response is not.</p></div>
 </div></article>
 <article class="story-row" id="characterisation">
-<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="Particle image velocimetry video showing vortex-ring velocity vectors and vorticity" controls="" controlslist="nodownload" draggable="false" oncontextmenu="return false" playsinline="" poster="assets/images/poster-piv.jpg" preload="metadata"><source src="assets/media/Vortex ring PIV_analysed into the MAtalb PIVlab.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Experimental PIV velocity and vorticity fields.</figcaption></figure>
+<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="Particle image velocimetry video showing vortex-ring velocity vectors and vorticity" controlslist="nodownload nofullscreen noremoteplayback" data-scroll-autoplay="" disablepictureinpicture="" disableremoteplayback="" draggable="false" loop="" muted="" oncontextmenu="return false" playsinline="" poster="assets/images/poster-piv.jpg" preload="metadata" tabindex="-1" webkit-playsinline=""><source src="assets/media/Vortex ring PIV_analysed into the MAtalb PIVlab.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Experimental PIV velocity and vorticity fields.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">03 <span class="kicker-rule"></span> FLOW CHARACTERISATION</span>
 <h3>Looking beyond the vortex shape.</h3><p>Time-resolved particle image velocimetry connects the visible structure with velocity, vorticity, circulation and vortex-core scales—the quantities that govern the ensuing droplet interaction.</p></div>
 </div></article>
 <article class="story-row" id="interaction">
-<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="High-speed experimental movie of polydisperse water droplets encountering a vortex ring" controls="" controlslist="nodownload" draggable="false" oncontextmenu="return false" playsinline="" poster="assets/images/poster-interaction.jpg" preload="metadata"><source src="assets/media/Interaction of vortex ring with polydisperse droplets.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Original high-speed vortex–droplet interaction footage.</figcaption></figure>
+<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="High-speed experimental movie of polydisperse water droplets encountering a vortex ring" controlslist="nodownload nofullscreen noremoteplayback" data-scroll-autoplay="" disablepictureinpicture="" disableremoteplayback="" draggable="false" loop="" muted="" oncontextmenu="return false" playsinline="" poster="assets/images/poster-interaction.jpg" preload="metadata" tabindex="-1" webkit-playsinline=""><source src="assets/media/Interaction of vortex ring with polydisperse droplets.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Original high-speed vortex–droplet interaction footage.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">04 <span class="kicker-rule"></span> DROPLET–VORTEX INTERACTION</span>
 <h3>A single vortex. Many different journeys.</h3><p>Watch how polydisperse droplets respond as a ring passes through. Near-core deflection, fly-by motion and comparatively weak far-field encounters emerge from the same coherent flow.</p></div>
 </div></article>
 <div class="chapter-heading second-chapter chapter-droplets"><span class="chapter-index"><strong>02</strong><small>INTERACTION</small></span><h3>Follow the droplets.</h3><p>From individual trajectories to clusters, voids and near-contact pair dynamics.</p></div>
 <article class="story-row" id="tracking">
-<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="MATLAB reconstruction of droplet trajectories in relation to the vortex" controls="" controlslist="nodownload" draggable="false" oncontextmenu="return false" playsinline="" poster="assets/images/poster-tracking.jpg" preload="metadata"><source src="assets/media/Matlab analysed movie of exp. clip of interaction of vortex ring with droplets.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Measured trajectories and vortex-frame reconstruction.</figcaption></figure>
+<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="MATLAB reconstruction of droplet trajectories in relation to the vortex" controlslist="nodownload nofullscreen noremoteplayback" data-scroll-autoplay="" disablepictureinpicture="" disableremoteplayback="" draggable="false" loop="" muted="" oncontextmenu="return false" playsinline="" poster="assets/images/poster-tracking.jpg" preload="metadata" tabindex="-1" webkit-playsinline=""><source src="assets/media/Matlab analysed movie of exp. clip of interaction of vortex ring with droplets.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Measured trajectories and vortex-frame reconstruction.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">05 <span class="kicker-rule"></span> LAGRANGIAN DYNAMICS</span>
 <h3>Following a droplet changes the view.</h3><p>In the translating vortex frame of reference, tracking reveals how each droplet moves relative to the coherent structure—not just across the laboratory image.</p></div>
 </div></article>
 <article class="story-row" id="clustering">
-<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="Experimental vortex-frame droplet Voronoï tessellation movie" controls="" controlslist="nodownload" draggable="false" oncontextmenu="return false" playsinline="" poster="assets/images/poster-voronoi.jpg" preload="metadata"><source src="assets/media/Vortex ring frame voronoii analysis.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Voronoï classification of droplets in the vortex frame.</figcaption></figure>
+<figure class="story-media video-media vortex-video-reduced"><div class="media-frame"><video aria-label="Experimental vortex-frame droplet Voronoï tessellation movie" controlslist="nodownload nofullscreen noremoteplayback" data-scroll-autoplay="" disablepictureinpicture="" disableremoteplayback="" draggable="false" loop="" muted="" oncontextmenu="return false" playsinline="" poster="assets/images/poster-voronoi.jpg" preload="metadata" tabindex="-1" webkit-playsinline=""><source src="assets/media/Vortex ring frame voronoii analysis.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Voronoï classification of droplets in the vortex frame.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">06 <span class="kicker-rule"></span> PREFERENTIAL CONCENTRATION</span>
 <h3>Patterns hiding in a cloud of points.</h3><p>Voronoï tessellation exposes droplet-rich clusters and depleted voids. Their locations change across and around the moving vortex, revealing more than an average concentration can.</p></div>
 </div></article>
@@ -385,7 +392,7 @@
 <h3>Then, the experiment gets more complex.</h3><p>The rough-wall wind-tunnel facility produced an approximately 1 m thick turbulent boundary layer. It let us study droplet dynamics after sustained exposure to shear and turbulent fluctuations—an atmospheric-boundary-layer-like experiment, not a complete simulation of clouds.</p></div>
 </div></article>
 <article class="story-row" id="tbl-voronoi">
-<figure class="story-media video-media"><div class="media-frame"><video aria-label="Voronoï analysis of the droplet field in a rough-wall turbulent boundary layer" controls="" controlslist="nodownload" draggable="false" oncontextmenu="return false" playsinline="" poster="assets/images/tbl-video-poster.jpg" preload="metadata"><source src="assets/media/tbl-voronoi.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Time-resolved TBL droplet Voronoï analysis.</figcaption></figure>
+<figure class="story-media video-media"><div class="media-frame"><video aria-label="Voronoï analysis of the droplet field in a rough-wall turbulent boundary layer" controlslist="nodownload nofullscreen noremoteplayback" data-scroll-autoplay="" disablepictureinpicture="" disableremoteplayback="" draggable="false" loop="" muted="" oncontextmenu="return false" playsinline="" poster="assets/images/tbl-video-poster.jpg" preload="metadata" tabindex="-1" webkit-playsinline=""><source src="assets/media/tbl-voronoi.mp4" type="video/mp4"/>Your browser does not support MP4 video playback.</video></div><figcaption>Time-resolved TBL droplet Voronoï analysis.</figcaption></figure>
 <div class="story-copy"><div class="story-copy-inner"><span class="story-kicker">09 <span class="kicker-rule"></span> DROPLETS IN TURBULENCE</span>
 <h3>Does the organisation survive turbulence?</h3><p>Even after prolonged exposure to a turbulent boundary layer, the droplet positions remain non-random. The comparison with isolated vortices opens up questions about interaction history and clustering.</p></div>
 </div></article>
@@ -409,30 +416,88 @@
 </div></div><div class="contact-details"><span class="detail-title">FE2B FLUIDS LAB</span><address>Room 133, Fluid Mechanics Laboratory<br/>Department of Applied Mechanics<br/>Indian Institute of Technology Delhi<br/>New Delhi 110016, India</address><span class="detail-title">PROFESSIONAL LINKS</span><div class="socials"><a href="https://scholar.google.com/citations?user=jcx9DrMAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Google Scholar ↗</a><a href="https://orcid.org/0009-0002-3814-1960" rel="noopener noreferrer" target="_blank">ORCID ↗</a><a href="https://www.linkedin.com/in/manojkumar-gupta-09975a247/" rel="noopener noreferrer" target="_blank">LinkedIn ↗</a><a href="https://narsingjha.github.io/" rel="noopener noreferrer" target="_blank">FE2B Fluids Lab ↗</a></div></div></div></section>
 </main>
 <footer class="site-footer"><div class="container footer-grid"><span>© <span id="copyright-year">2026</span> Manojkumar I. Gupta</span><span>Experimental fluid mechanics · IIT Delhi</span><a href="#top">Back to top ↑</a></div><p class="media-permission-note">Please request permission before reusing research photographs or videos.</p></footer>
-<dialog aria-label="View research image" class="image-viewer" id="image-viewer"><button aria-label="Close image viewer" class="viewer-close" type="button">Close ×</button><img alt="" draggable="false" oncontextmenu="return false" src=""/><p class="viewer-caption"></p></dialog>
-<script id="site-script-failsafe">// Progressive enhancement: site remains readable if JS is disabled.
+
+<script id="site-script-failsafe">// Academic research portfolio: intersection-controlled, silent looping video playback.
 (()=>{'use strict';
  const menu=document.querySelector('.nav-toggle'),nav=document.querySelector('.nav-links');
- if(menu&&nav){const close=()=>{nav.classList.remove('is-open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation')};menu.addEventListener('click',()=>{let isOpen=!nav.classList.contains('is-open');nav.classList.toggle('is-open',isOpen);menu.setAttribute('aria-expanded',String(isOpen));menu.setAttribute('aria-label',isOpen?'Close navigation':'Open navigation')});nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});document.addEventListener('click',e=>{if(!nav.contains(e.target)&&!menu.contains(e.target))close()})}
+ if(menu&&nav){
+   const close=()=>{nav.classList.remove('is-open');menu.setAttribute('aria-expanded','false');menu.setAttribute('aria-label','Open navigation')};
+   menu.addEventListener('click',()=>{const opened=!nav.classList.contains('is-open');nav.classList.toggle('is-open',opened);menu.setAttribute('aria-expanded',String(opened));menu.setAttribute('aria-label',opened?'Close navigation':'Open navigation')});
+   nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',close));
+   document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});
+   document.addEventListener('click',e=>{if(!nav.contains(e.target)&&!menu.contains(e.target))close()});
+ }
  const year=document.querySelector('#copyright-year');if(year)year.textContent=String(new Date().getFullYear());
- const videos=[...document.querySelectorAll('video')];videos.forEach(v=>v.addEventListener('play',()=>{for(const other of videos)if(other!==v&&!other.paused)other.pause()}));
- const dlg=document.querySelector('#image-viewer');if(dlg&&typeof dlg.showModal==='function'){const target=dlg.querySelector('img'),caption=dlg.querySelector('.viewer-caption');document.querySelectorAll('.image-media .media-frame img').forEach(img=>{img.setAttribute('tabindex','0');img.setAttribute('role','button');img.setAttribute('aria-label','Enlarge '+img.alt);function open(){target.src=img.currentSrc||img.src;target.alt=img.alt;caption.textContent=img.closest('figure').querySelector('figcaption')?.textContent||img.alt;dlg.showModal()}img.addEventListener('click',open);img.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();open()}})});dlg.querySelector('.viewer-close').addEventListener('click',()=>dlg.close());dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()})}
- if('IntersectionObserver'in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){const els=[...document.querySelectorAll('.story-copy-inner,.chapter-heading,.discovery-tile')];const observer=new IntersectionObserver(entries=>{for(const e of entries){if(e.isIntersecting){e.target.classList.add('is-visible');observer.unobserve(e.target)}}},{rootMargin:'0px 0px -15px 0px',threshold:.08});requestAnimationFrame(()=>{els.forEach(el=>{if(el.getBoundingClientRect().top<innerHeight+40)el.classList.add('is-visible')});document.body.classList.add('reveal-ready');els.forEach(e=>observer.observe(e))})}
-
- // Remove native download affordances where supported; this does not secure publicly served files.
- videos.forEach(video=>{
-   video.setAttribute('controlslist','nodownload');
-   if(video.controlsList && typeof video.controlsList.add==='function'){
-     video.controlsList.add('nodownload');
-   }
+ const videos=[...document.querySelectorAll('video[data-scroll-autoplay]')];
+ let current=null;
+ const ratios=new Map(videos.map(v=>[v,0]));
+ // Muted inline playback is required by Safari, Chrome and most other browsers for hands-free autoplay.
+ videos.forEach(v=>{
+   v.muted=true; v.defaultMuted=true; v.loop=true; v.playsInline=true;v.controls=false;
+   v.setAttribute('controlslist','nodownload nofullscreen noremoteplayback');
+   v.setAttribute('disablepictureinpicture','');
+   v.setAttribute('disableremoteplayback','');
  });
- const protectedTarget=(target)=>target instanceof Element && !!target.closest('.story-media .media-frame, .portrait, .image-viewer img');
- document.addEventListener('contextmenu',event=>{
-   if(protectedTarget(event.target)) event.preventDefault();
- },true);
- document.addEventListener('dragstart',event=>{
-   if((event.target instanceof Element) && event.target.matches('img, video') && protectedTarget(event.target)) event.preventDefault();
- },true);
-
-})();</script>
+ function resetVideo(v){
+   v.pause();
+   try{if(v.readyState>0 || v.currentTime>0)v.currentTime=0}catch(_e){}
+ }
+ function syncPlayback(){
+   let next=null,max=0;
+   if(!document.hidden){
+     for(const [video,ratio] of ratios){if(ratio>max){max=ratio;next=video}}
+     // The recording starts only once a meaningful part of it occupies the viewport.
+     if(max<0.32)next=null;
+   }
+   if(current && current!==next){resetVideo(current)}
+   // Only one of the five recordings can run at a time.
+   for(const v of videos){if(v!==next && v!==current && (!v.paused || v.currentTime>0))resetVideo(v)}
+   if(next && next!==current){
+     // On re-entry, start from the beginning. Looping is handled by the media element.
+     try{next.currentTime=0}catch(_e){}
+     const attempt=next.play();
+     if(attempt && typeof attempt.catch==='function')attempt.catch(()=>{});
+   }
+   current=next;
+ }
+ function recalculateRatios(){
+   const viewportH=window.innerHeight || document.documentElement.clientHeight;
+   for(const video of videos){
+     const r=video.getBoundingClientRect();
+     const visible=Math.max(0,Math.min(viewportH,r.bottom)-Math.max(0,r.top));
+     ratios.set(video,r.height>0?visible/r.height:0);
+   }
+   syncPlayback();
+ }
+ if('IntersectionObserver' in window){
+   const observer=new IntersectionObserver(entries=>{
+     for(const entry of entries)ratios.set(entry.target,entry.intersectionRatio);
+     syncPlayback();
+   },{threshold:[0,.1,.2,.3,.32,.4,.5,.6,.75,.9,1]});
+   videos.forEach(v=>observer.observe(v));
+ }else{
+   // Legacy browsers: simple, throttled scroll fallback.
+   let scheduled=false;
+   const update=()=>{if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;recalculateRatios()})};
+   window.addEventListener('scroll',update,{passive:true});
+   window.addEventListener('resize',update,{passive:true});
+   update();
+ }
+ document.addEventListener('visibilitychange',()=>{
+   if(document.hidden){for(const video of videos)resetVideo(video);current=null}
+   else recalculateRatios();
+ });
+ window.addEventListener('pageshow',recalculateRatios);
+ // Prevent casual saving of research media; public GitHub media remains technically accessible.
+ const protectedTarget=target=>target instanceof Element && !!target.closest('.story-media .media-frame, .portrait');
+ document.addEventListener('contextmenu',e=>{if(protectedTarget(e.target))e.preventDefault()},true);
+ document.addEventListener('dragstart',e=>{if(e.target instanceof Element && e.target.matches('img,video') && protectedTarget(e.target))e.preventDefault()},true);
+ // Animation is purely visual; core playback does not depend on animation preference.
+ if('IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+   const els=[...document.querySelectorAll('.story-copy-inner,.chapter-heading,.discovery-tile')];
+   const reveal=new IntersectionObserver(entries=>{for(const e of entries)if(e.isIntersecting){e.target.classList.add('is-visible');reveal.unobserve(e.target)}},{rootMargin:'0px 0px -15px 0px',threshold:.08});
+   requestAnimationFrame(()=>{els.forEach(el=>{if(el.getBoundingClientRect().top<innerHeight+40)el.classList.add('is-visible')});document.body.classList.add('reveal-ready');els.forEach(el=>reveal.observe(el))});
+ }
+})();
+</script>
 </body></html>

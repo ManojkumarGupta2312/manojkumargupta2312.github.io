@@ -51,3 +51,13 @@ All five **actively displayed** videos and the newest two-page CV are included. 
 ## Scientific qualifications
 
 The site describes the contribution of finite droplet inertia, gravity and vortical structures to transport and preferential concentration. Collision-relevant kinematic near-contact encounter kernels **are not** direct measurements of physical collisions or coalescence efficiencies. Laboratory ABL-like turbulence provides selected flow similarity, **not complete atmospheric equivalence**.
+
+## Final playback update — December 2026
+
+- All five scientific videos start **automatically, muted**, when at least approximately one-third of a recording is visible in the browser viewport. This is necessary because mainstream browsers generally block unmuted autoplay without a user gesture.
+- Videos **loop automatically** while visible. When a video is scrolled sufficiently out of view or another video becomes the most visible, it **pauses and resets to the first frame**. Scrolling back starts it again from the beginning. Switching tabs also pauses and resets.
+- The built-in video control bar, fullscreen option, and Picture-in-Picture/remote-playback affordances are disabled. The image-enlargement dialog and associated magnifying behavior have been removed. Research images remain visible inline.
+- Video recordings, original image files, PDF links and CV are **unchanged** from your uploaded `One more update.zip` (other than website code); no videos were re-encoded.
+- This is **not** DRM: a public GitHub Pages site can still be inspected, screen-recorded or have its linked media files retrieved. UI restrictions prevent casual fullscreen/download actions only.
+
+Browser behavior note: muted autoplay can be delayed or suppressed by user-level power-saving/data-saving settings. The page continues showing poster images if autoplay is blocked.
